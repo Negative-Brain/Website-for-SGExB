@@ -23,16 +23,16 @@ jobs:
         env:
             ENGINE_TOKEN: ${{ secrets.ENGINE_REPO_TOKEN }}
         run: |
-          chmod +x .github/scripts/get_release.sh
-          .github/scripts/get_release.sh
+          chmod +x scripts/get_release.sh
+          scripts/get_release.sh
 
       - name: Setup Pages
         uses: actions/configure-pages@v6
 
       - name: Build Website
         run: |
-          chmod +x .github/scripts/build_website.sh
-          .github/scripts/build_website.sh
+          chmod +x scripts/build_website.sh
+          scripts/build_website.sh
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
