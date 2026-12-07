@@ -2,7 +2,7 @@
 
 set -e
 
-ENGINE_REPO="sshiiden/SGExB"
+ENGINE_REPO="$GITHUB_REPOSITORY_OWNER/SGExB"
 DOWNLOAD_DIR="release_assets"
 
 echo "Fetching latest release from $ENGINE_REPO ..."
